@@ -1,0 +1,6 @@
+{
+  "name": "JagaDompet AI",
+  "description": "Aplikasi manajemen keuangan harian berbasis AI dalam Bahasa Indonesia dengan scan struk QRIS, catat cepat bahasa santai, dashboard anggaran real-time, dan detektor kebocoran keuangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
